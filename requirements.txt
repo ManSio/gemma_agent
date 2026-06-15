@@ -1,5 +1,5 @@
 # Core / Telegram
-aiogram>=3.28.2
+aiogram>=3.29.0
 python-dotenv>=1.2.2
 pydantic>=2.13.4
 # IANA tz on Windows (zoneinfo); on Linux optional if system tzdata present
